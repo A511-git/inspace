@@ -30,9 +30,9 @@ from tqdm import tqdm
 if 'CUDA_VISIBLE_DEVICES' not in os.environ:
     os.environ['CUDA_VISIBLE_DEVICES'] = '0'
 if 'ATTN_BACKEND' not in os.environ:
-    os.environ['ATTN_BACKEND'] = 'xformers'
+    os.environ['ATTN_BACKEND'] = 'flash_attn'
 if 'SPARSE_ATTN_BACKEND' not in os.environ:
-    os.environ['SPARSE_ATTN_BACKEND'] = 'xformers'
+    os.environ['SPARSE_ATTN_BACKEND'] = 'flash_attn'
 
 print(f"[DEBUG] CUDA_VISIBLE_DEVICES = {os.environ.get('CUDA_VISIBLE_DEVICES', 'not set')}")
 

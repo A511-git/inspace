@@ -5,7 +5,7 @@ from typing import *
 
 CONV = 'flex_gemm' 
 DEBUG = False
-ATTN = 'xformers'
+ATTN = 'flash_attn'
 
 def __from_env():
     import os
