@@ -426,7 +426,7 @@ wheels = [
 [[package]]
 name = "flex-gemm"
 version = "1.0.0"
-source = { path = "wheels/flex_gemm-1.0.0-cp310-cp310-linux_x86_64.whl" }
+source = { path = "wheels/flex_gemm-1.0.0+cu128sm89-cp310-cp310-linux_x86_64.whl" }
 dependencies = [
     { name = "filelock" },
     { name = "torch" },
@@ -434,7 +434,7 @@ dependencies = [
     { name = "triton-windows", marker = "sys_platform == 'win32'" },
 ]
 wheels = [
-    { filename = "flex_gemm-1.0.0-cp310-cp310-linux_x86_64.whl", hash = "sha256:94dc96b8ac3e53f6d6039d1ad893ef0d047c65d2e4e8e9e6233016a63bfe6201" },
+    { filename = "flex_gemm-1.0.0+cu128sm89-cp310-cp310-linux_x86_64.whl", hash = "sha256:7ef95162aee29d2ee57b6876238daa234a5207a28ade1605c20b79159d0f19d6" },
 ]
 
 [package.metadata]
@@ -756,7 +756,7 @@ train = [
 requires-dist = [
     { name = "cumesh", path = "wheels/cumesh-0.0.1-cp310-cp310-linux_x86_64.whl" },
     { name = "easydict" },
-    { name = "flex-gemm", path = "wheels/flex_gemm-1.0.0-cp310-cp310-linux_x86_64.whl" },
+    { name = "flex-gemm", path = "wheels/flex_gemm-1.0.0+cu128sm89-cp310-cp310-linux_x86_64.whl" },
     { name = "gradio", specifier = ">=5.0.0,<=6.0.1" },
     { name = "huggingface-hub" },
     { name = "imageio" },
